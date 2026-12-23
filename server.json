@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.isbotfriendly/isbotfriendly",
+  "title": "isbotfriendly",
+  "description": "Find US businesses that work with AI agents: policies, reports by channel, services, alternatives.",
+  "version": "1.2.0",
+  "websiteUrl": "https://isbotfriendly.com/agents/",
+  "icons": [
+    { "src": "https://isbotfriendly.com/brand/logo.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://isbotfriendly.com/brand/logo.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.isbotfriendly.com/mcp/public" }
+  ]
+}

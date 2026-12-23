@@ -1,0 +1,14 @@
+{
+  "name": "isbotfriendly",
+  "version": "1.2.0",
+  "description": "Check how US businesses work with AI agents by phone, web, chat and other channels before you book, buy or call. Find ones nearby for a service you need, and alternatives when one turns your assistant away.",
+  "author": {
+    "name": "Streamr.mobi",
+    "email": "support@isbotfriendly.com"
+  },
+  "homepage": "https://isbotfriendly.com/agents/",
+  "repository": "https://github.com/isbotfriendly/connector",
+  "license": "MIT",
+  "keywords": ["ai-agents", "business", "local", "customer-service", "booking", "mcp"],
+  "logo": "assets/logo.svg"
+}
