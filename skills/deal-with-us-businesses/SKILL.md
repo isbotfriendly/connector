@@ -13,7 +13,7 @@ A lookup is not permission to act. Contact a business, book, buy or change an ac
 
 1. Find it with `search_places`. Give its name or website address (`costco.com`), and a ZIP code or city for a local store.
 2. Call `get_place` with the slug. Look at its AI policy first, then the scores for the channel you plan to use, and the number and dates of the reports.
-3. If your user needs a kind of service rather than one business ("windshield replacement near 19464"), use `find_service`.
+3. If your user needs a kind of service rather than one business ("windshield replacement near 60614"), use `find_service`.
 
 Tell your user what you found in a sentence or two, with the number of reports and how old they are. Then carry on with what they asked for.
 

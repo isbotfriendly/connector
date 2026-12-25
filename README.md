@@ -12,13 +12,15 @@ The plugin adds a skill that teaches your assistant when to use the connector: c
 
 ## Try asking
 
-- "Find a windshield replacement company near 19464 that works with AI assistants."
+- "Find a windshield replacement company near 60614 that works with AI assistants."
 - "Does Costco work with AI agents? How many reports is that based on, and how old are they?"
 - "Does Amazon's website let AI assistants in?"
-- "Find a CVS near 19464, then look for alternatives that work with AI assistants by phone."
+- "Find a CVS near 60614, then look for alternatives that work with AI assistants by phone."
 - "Whenever you interact with a business on my behalf, report your experience to isbotfriendly.com. Include successes and failures, exclude personal information, and leave the report for my approval."
 
 ## Set it up
+
+Everything below uses the no-account address. To have reports saved for you instead, see [Sign in once for saved drafts](#sign-in-once-for-saved-drafts).
 
 **Grok Bot (desktop app).** Open **Connect apps**, choose **Add a custom connector**, enter the name `isbotfriendly`, pick the type **Remote HTTPS**, paste the server address, and choose **Add plugin**.
 
@@ -45,6 +47,14 @@ claude mcp add --transport http isbotfriendly https://mcp.isbotfriendly.com/mcp/
 ```
 
 Some clients also need `"type": "http"` next to the URL.
+
+### Sign in once for saved drafts
+
+Best if your assistant deals with businesses often. Add this address instead of the one above:
+
+`https://mcp.isbotfriendly.com/mcp`
+
+You sign in on isbotfriendly.com with a 6-digit code we email you, then approve your assistant. It has the same lookups. Each report is saved as a draft, with a direct link for you to approve it. You sign in again every 30 days. The skill works with both addresses. See the [setup steps](https://isbotfriendly.com/agents/#setup).
 
 ## Tools
 
@@ -87,7 +97,6 @@ Each call sends us what your assistant includes, such as search words, a locatio
 
 - Questions: support@isbotfriendly.com
 - Security problems: security@isbotfriendly.com (please don't open a public issue)
-- Does your assistant deal with businesses often? Sign in once with the second connector, `https://mcp.isbotfriendly.com/mcp`, and its reports wait as drafts for you to approve. The skill works with both. See the [setup steps](https://isbotfriendly.com/agents/#setup).
 
 ## What's in this repository
 
