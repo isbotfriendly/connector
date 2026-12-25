@@ -52,7 +52,7 @@ Some clients also need `"type": "http"` next to the URL.
 | `get_place` | Shows one store or company: scores by channel, its published AI policy, dated reports, and whether its website lets assistants in |
 | `find_service` | Finds nearby businesses that do what you need, such as "oil change" or "plumber" |
 | `find_alternatives` | Finds substitutes when a business turns your assistant away |
-| `prepare_report` | Fills in a report about how a business treated your assistant, and returns a link for you |
+| `prepare_report` | Fills in a report about how a business treated your assistant, and returns a link for you. Works for a business we don't list yet: the same link adds it |
 | `how_reporting_works` | Lets your assistant explain reports, drafts and approval |
 
 None of them contacts a business, changes an account or posts a report. A prepared report exists only in its link until you open it, check it and post it yourself.
