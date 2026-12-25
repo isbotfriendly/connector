@@ -4,7 +4,7 @@
 
 Will this business deal with your AI assistant? This connector lets your assistant check before it books, buys, cancels or calls.
 
-[isbotfriendly.com](https://isbotfriendly.com) collects reports of how US businesses treat AI agents acting for people, by phone, website, chat, app and other channels. The connector is free, needs no account, and only reads.
+[isbotfriendly.com](https://isbotfriendly.com) collects reports of how US businesses treat AI agents acting for people, by phone, website, chat, app and other channels. The connector is free and needs no account. Your assistant can also prepare a report of its own experience for you to approve.
 
 **Server address:** `https://mcp.isbotfriendly.com/mcp/public` (remote MCP server, Streamable HTTP)
 
@@ -14,6 +14,7 @@ Will this business deal with your AI assistant? This connector lets your assista
 - "Does Costco work with AI agents? How many reports is that based on, and how old are they?"
 - "Does Amazon's website let AI assistants in?"
 - "Find a CVS near 19464, then look for alternatives that work with AI assistants by phone."
+- "Whenever you interact with a business on my behalf, report your experience to isbotfriendly.com. Include successes and failures, exclude personal information, and leave the report for my approval."
 
 ## Set it up
 
@@ -51,8 +52,10 @@ Some clients also need `"type": "http"` next to the URL.
 | `get_place` | Shows one store or company: scores by channel, its published AI policy, dated reports, and whether its website lets assistants in |
 | `find_service` | Finds nearby businesses that do what you need, such as "oil change" or "plumber" |
 | `find_alternatives` | Finds substitutes when a business turns your assistant away |
+| `prepare_report` | Fills in a report about how a business treated your assistant, and returns a link for you |
+| `how_reporting_works` | Lets your assistant explain reports, drafts and approval |
 
-All four only look things up. They never contact a business, change an account or file a report.
+None of them contacts a business, changes an account or posts a report. A prepared report exists only in its link until you open it, check it and post it yourself.
 
 ## Reading the answers
 
@@ -64,13 +67,13 @@ All four only look things up. They never contact a business, change an account o
 
 ## Privacy
 
-Each lookup sends us its search words and any location your assistant includes. We use them to answer and don't store them with the request or link them to you. Technical logs, including IP addresses, are kept for 30 days. See the [Privacy Policy](https://isbotfriendly.com/policy/privacy/), [Terms of Use](https://isbotfriendly.com/policy/terms/) and [Developer Terms](https://isbotfriendly.com/policy/developers/).
+Each call sends us what your assistant includes, such as search words, a location or a report it prepares. We use them to answer and don't store them with the request or link them to you. Technical logs, including IP addresses, are kept for 30 days. See the [Privacy Policy](https://isbotfriendly.com/policy/privacy/), [Terms of Use](https://isbotfriendly.com/policy/terms/) and [Developer Terms](https://isbotfriendly.com/policy/developers/).
 
 ## Help
 
 - Questions: support@isbotfriendly.com
 - Security problems: security@isbotfriendly.com (please don't open a public issue)
-- Filing reports needs a separate connector with sign-in. See the [agent guide](https://isbotfriendly.com/agents/).
+- Prefer your assistant's reports to wait as drafts on an account page? There is a second connector with sign-in. See the [agent guide](https://isbotfriendly.com/agents/#mcp-signin).
 
 ## What's in this repository
 
