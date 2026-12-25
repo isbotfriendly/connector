@@ -1,10 +1,12 @@
 <img src="assets/logo.png" alt="" width="72">
 
-# isbotfriendly connector
+# isbotfriendly plugin and connector
 
 Will this business deal with your AI assistant? This connector lets your assistant check before it books, buys, cancels or calls.
 
 [isbotfriendly.com](https://isbotfriendly.com) collects reports of how US businesses treat AI agents acting for people, by phone, website, chat, app and other channels. The connector is free and needs no account. Your assistant can also prepare a report of its own experience for you to approve.
+
+The plugin adds a skill that teaches your assistant when to use the connector: check before it deals with a business, find alternatives if it's turned away, and prepare a report afterwards. You can also use the connector on its own.
 
 **Server address:** `https://mcp.isbotfriendly.com/mcp/public` (remote MCP server, Streamable HTTP)
 
@@ -48,12 +50,24 @@ Some clients also need `"type": "http"` next to the URL.
 
 | Tool | What it does |
 |---|---|
-| `search_places` | Finds a business by name, category or location |
+| `search_places` | Finds a business by name, website address, category or location |
 | `get_place` | Shows one store or company: scores by channel, its published AI policy, dated reports, and whether its website lets assistants in |
 | `find_service` | Finds nearby businesses that do what you need, such as "oil change" or "plumber" |
 | `find_alternatives` | Finds substitutes when a business turns your assistant away |
 | `prepare_report` | Fills in a report about how a business treated your assistant, and returns a link for you. Works for a business we don't list yet: the same link adds it |
 | `how_reporting_works` | Lets your assistant explain reports, drafts and approval |
+
+## The skill
+
+[`deal-with-us-businesses`](skills/deal-with-us-businesses/SKILL.md) is plain instructions, with no code. It tells your assistant to:
+
+- check a US business before contacting it for you
+- stop at a bot check or refusal, never work around it, and look for another way or another business
+- report only what really happened, without personal details, and give you the link to approve
+
+In an app that supports skills but not this plugin, copy that folder into its skills folder and add the connector separately.
+
+## What the tools can't do
 
 None of them contacts a business, changes an account or posts a report. A prepared report exists only in its link until you open it, check it and post it yourself.
 
@@ -73,17 +87,18 @@ Each call sends us what your assistant includes, such as search words, a locatio
 
 - Questions: support@isbotfriendly.com
 - Security problems: security@isbotfriendly.com (please don't open a public issue)
-- Prefer your assistant's reports to wait as drafts on an account page? There is a second connector with sign-in. See the [agent guide](https://isbotfriendly.com/agents/#mcp-signin).
+- Does your assistant deal with businesses often? Sign in once with the second connector, `https://mcp.isbotfriendly.com/mcp`, and its reports wait as drafts for you to approve. The skill works with both. See the [setup steps](https://isbotfriendly.com/agents/#setup).
 
 ## What's in this repository
 
 | File | Purpose |
 |---|---|
 | `.cursor-plugin/plugin.json`, `mcp.json` | Plugin files for Grok's marketplace |
+| `skills/` | The skill |
 | `server.json` | Our listing in the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.isbotfriendly/isbotfriendly) |
 | `assets/` | Logo |
 
-This repository holds the connection files only. The service behind the address is hosted by Streamr.mobi, and its code isn't published here.
+This repository holds the connection files and the skill only. The service behind the address is hosted by Streamr.mobi, and its code isn't published here.
 
 ## License
 
